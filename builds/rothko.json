@@ -1,0 +1,13 @@
+{
+  "response": [
+    {
+      "buildtype": "user",
+      "download": "https://你的下载地址/EvolutionX-17.0-20261229-rothko-12.6-Unofficial.zip",
+      "filename": "EvolutionX-17.0-20261229-rothko-12.6-Unofficial.zip",
+      "sha256": "文件的SHA256哈希",
+      "size": 文件字节数,
+      "timestamp": 1798378853,
+      "version": "12.6"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+This is Android 17 with December 2026 security patches
+- Clean flash required if coming from older builds
+Device changes:
+*内核更新到6.18.70
+Notable ROM changes:
+* 首次发布，修复大量bug
