@@ -2,12 +2,13 @@
   "response": [
     {
       "buildtype": "user",
-      "download": "https://sourceforge.net/projects/evolutionx-rothko-update/files/EvolutionX-17.0-20261229-rothko-12.6-Unofficial.zip",
-      "filename": "EvolutionX-17.0-20261229-rothko-12.6-Unofficial.zip",
-      "sha256": "3fe34a1e2fa8ecbdd29aac56be7e2a84565d9839e1203c58d5ca51b9995de8ee",
-      "size": 4077268525,
-      "timestamp": 1798378853,
+      "download": "https://sourceforge.net/projects/evolutionx-rothko-update/files/EvolutionX-17.0-20261230-rothko-12.6-Unofficial.zip/download",
+      "filename": "EvolutionX-17.0-20261230-rothko-12.6-Unofficial.zip",
+      "sha256": "615e401cdbbb64d3200132c330591bd3047612a0111f78b3610f10269067d666",
+      "size": 4132979851,
+      "timestamp": 1798632758,
       "version": "12.6"
+      "buildtype": "user"
     }
   ]
 }
